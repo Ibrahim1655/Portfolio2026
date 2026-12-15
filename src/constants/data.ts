@@ -58,6 +58,24 @@ export function getProjectBySlug(slug: string): Project | undefined {
 
 export const PROJECTS_DATA: Project[] = [
   {
+    id: "suivi-candidatures",
+    title: "Suivi de candidatures",
+    description:
+      "Application Next.js pour suivre mes candidatures de stage et d'alternance dans un tableau en colonnes (À postuler, Postulé, Entretien, Offre, Refusé), avec recherche, filtres et statistiques.",
+    context:
+      "Projet personnel réalisé pendant ma recherche de stage et d'alternance 2027, dans la continuité des TP Next.js du BUT. L'application est construite avec l'App Router en JavaScript et Bootstrap : les pages sont des composants serveur qui récupèrent les données via une API REST simulée (Route Handlers GET, POST, PATCH, DELETE sur un fichier JSON), et seules les parties interactives sont des composants client (tableau filtrable, formulaire d'ajout et de modification, boutons pour faire avancer une candidature). On y retrouve une fiche détaillée par candidature (route dynamique, fil d'Ariane, titre d'onglet dynamique), des états de chargement et d'erreur, une page « introuvable » et un accueil avec indicateurs (taux d'entretien, offres reçues). L'API simulée est pensée pour être remplacée par une API Spring Boot en gardant le même contrat JSON.",
+    difficulties:
+      "Aller plus loin que les TP en écrivant des données et pas seulement en les lisant : routes POST, PATCH et DELETE avec les bons codes de statut (201, 400, 404, 204) et une validation côté serveur. Bien répartir le travail entre composants serveur et composants client, puis rafraîchir les données après une modification avec router.refresh(). Réutiliser un même formulaire contrôlé pour la création et la modification, avec l'affichage des erreurs renvoyées par l'API. Combiner recherche et filtre sans dupliquer l'état React.",
+    techs: ["Next.js", "React", "JavaScript", "Bootstrap", "API REST"],
+    date: "Décembre 2026",
+    link: "",
+    image: "/img/suivi_candidatures_tableau.png",
+    screens: [
+      "/img/suivi_candidatures_accueil.png",
+      "/img/suivi_candidatures_fiche.png",
+    ],
+  },
+  {
     id: "oasis-garden-meaux",
     title: "Oasis Garden Meaux",
     description:
